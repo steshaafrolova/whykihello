@@ -1,0 +1,210 @@
+/* ============================================
+   WHYKI — Support Page
+   ============================================ */
+
+/* --- Support Grid --- */
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+.support-card {
+  border: 1.5px solid var(--black);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.support-icon {
+  margin-bottom: 20px;
+  color: var(--black);
+}
+
+.support-card h3 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.support-card p {
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.7;
+}
+
+.support-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.support-card ul li {
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.7;
+  margin-bottom: 10px;
+  padding-left: 0;
+}
+
+.support-card ul li strong {
+  font-weight: 500;
+  color: var(--black);
+}
+
+/* --- Form Section --- */
+.form-section {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.form-section h2 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.form-desc {
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--gray);
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.form-desc a {
+  font-weight: 400;
+  border-bottom: 1px solid var(--light-gray);
+  transition: border-color 0.3s;
+}
+
+.form-desc a:hover {
+  border-color: var(--black);
+  opacity: 1;
+}
+
+/* --- Form --- */
+.support-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--black);
+  background: var(--card-bg);
+  border: 1.5px solid var(--light-gray);
+  border-radius: 10px;
+  padding: 14px 16px;
+  outline: none;
+  transition: border-color 0.3s;
+  -webkit-appearance: none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--light-gray);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--black);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-group select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23666' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+}
+
+/* --- Submit --- */
+.submit-btn {
+  display: inline-block;
+  padding: 16px 36px;
+  background: var(--black);
+  color: var(--bg);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s, opacity 0.3s;
+  align-self: flex-start;
+}
+
+.submit-btn:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* --- Success State --- */
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.form-success.visible {
+  display: block;
+}
+
+.success-icon {
+  margin-bottom: 20px;
+  color: var(--black);
+}
+
+.form-success h3 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.form-success p {
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--gray);
+}
+
+/* --- Responsive --- */
+@media (max-width: 640px) {
+  .support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .support-card {
+    padding: 24px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
