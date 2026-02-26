@@ -68,7 +68,11 @@
       <h2>Contact Us</h2>
       <p class="form-desc">Fill out the form or email us directly at <a href="mailto:whykihello@gmail.com">whykihello@gmail.com</a></p>
 
-      <form class="support-form" id="supportForm">
+      <form class="support-form" id="supportForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="f819a2d8-9b90-4b13-b6e5-e588ded5616f">
+        <input type="hidden" name="subject" value="Whyki Support Request">
+        <input type="hidden" name="from_name" value="Whyki Support Form">
+
         <div class="form-group">
           <label for="name">Name</label>
           <input type="text" id="name" name="name" placeholder="Your name" required>
@@ -122,25 +126,30 @@
       e.preventDefault();
 
       const form = this;
-      const data = {
-        name: form.name.value,
-        email: form.email.value,
-        type: form.type.value,
-        message: form.message.value,
-      };
+      const btn = form.querySelector('.submit-btn');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
 
-      // Send via mailto as fallback
-      const subject = encodeURIComponent('[Whyki Support] ' + data.type + ' — ' + data.name);
-      const body = encodeURIComponent(
-        'Name: ' + data.name + '\n' +
-        'Email: ' + data.email + '\n' +
-        'Type: ' + data.type + '\n\n' +
-        data.message
-      );
-      window.location.href = 'mailto:whykihello@gmail.com?subject=' + subject + '&body=' + body;
-
-      form.style.display = 'none';
-      document.getElementById('formSuccess').classList.add('visible');
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: new FormData(form),
+      })
+        .then(res => res.json())
+        .then(data => {
+          if (data.success) {
+            form.style.display = 'none';
+            document.getElementById('formSuccess').classList.add('visible');
+          } else {
+            btn.textContent = 'Send Message';
+            btn.disabled = false;
+            alert('Something went wrong. Please try again or email us at whykihello@gmail.com');
+          }
+        })
+        .catch(() => {
+          btn.textContent = 'Send Message';
+          btn.disabled = false;
+          alert('Something went wrong. Please try again or email us at whykihello@gmail.com');
+        });
     });
   </script>
 
