@@ -29,6 +29,8 @@ const translations = {
     f5_desc: 'Дізнайся що сталось сьогодні, хто народився та цікаві факти дня.',
     f6_title: 'Віджети',
     f6_desc: 'Цитата дня прямо на головному екрані твого телефону. iOS та Android.',
+    f7_title: 'Свої цитати',
+    f7_desc: 'Додавай власні цитати, думки та нотатки. Твоя персональна колекція мудрості.',
     scatter_text: 'Whyki — це не просто застосунок. Це твій щоденний ритуал мудрості. Кожного ранку нова цитата, кожного вечора нове знання. Мінімалістичний дизайн, що не відволікає. Просто мудрість.',
     topics_title: '14 тем для тебе',
     t_quotes: 'Цитати', t_facts: 'Факти', t_ai: 'AI', t_coding: 'Код',
@@ -52,7 +54,8 @@ const translations = {
     download_desc: 'Завантаж Whyki безкоштовно та почни свою подорож знань вже сьогодні.',
     store_available: 'Завантажити з',
     store_get: 'Завантажити з',
-    footer_rights: 'Всі права захищено.'
+    footer_rights: 'Всі права захищено.',
+    footer_credit: 'Дизайн та розробка'
   },
   en: {
     nav_features: 'Features',
@@ -79,6 +82,8 @@ const translations = {
     f5_desc: 'Discover what happened today, who was born and fun daily facts.',
     f6_title: 'Widgets',
     f6_desc: 'Quote of the day right on your phone home screen. iOS & Android.',
+    f7_title: 'Your quotes',
+    f7_desc: 'Add your own quotes, thoughts and notes. Your personal wisdom collection.',
     scatter_text: 'Whyki is not just an app. It is your daily wisdom ritual. Every morning a new quote, every evening new knowledge. Minimalist design that does not distract. Just wisdom.',
     topics_title: '14 topics for you',
     t_quotes: 'Quotes', t_facts: 'Facts', t_ai: 'AI', t_coding: 'Coding',
@@ -102,7 +107,8 @@ const translations = {
     download_desc: 'Download Whyki for free and start your knowledge journey today.',
     store_available: 'Download on',
     store_get: 'Get it on',
-    footer_rights: 'All rights reserved.'
+    footer_rights: 'All rights reserved.',
+    footer_credit: 'Design & development'
   }
 };
 
